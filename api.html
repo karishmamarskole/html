@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-blue-100 min-h-screen flex flex-col items-center justify-center">
+    <div class="bg-white rounded-lg shadow-lg p-6 w-full max-w-md">
+        <h1 class="text-2xl font-bold text-center mb-4">Weather App</h1>
+        <div class="flex gap-2 mb-4">
+            <input type="text" id="city-input" placeholder="Enter city name" class="border border-gray-300 rounded p-2 flex-grow">
+            <button id="get-weather-btn" class="bg-blue-500 text-white rounded p-2 px-4 hover:bg-blue-600">Search</button>
+        </div>
+        <div id="weather-info" class="mt-4 text-center hidden">
+            <div class="flex justify-center">
+                <img id="weather-icon" src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bfc5268c-473e-406b-bea2-87e19e579ea9.png" alt="Weather icon" class="h-20 w-20">
+            </div>
+            <h2 id="city-name" class="text-xl font-semibold mt-2"></h2>
+            <div class="bg-blue-50 rounded-lg p-4 mt-2">
+                <p id="temperature" class="text-3xl font-bold"></p>
+                <p id="description" class="text-lg capitalize"></p>
+            </div>
+            <div class="grid grid-cols-2 gap-2 mt-4">
+                <div class="bg-gray-50 p-2 rounded">
+                    <p class="text-sm text-gray-500">Humidity</p>
+                    <p id="humidity" class="font-medium"></p>
+                </div>
+                <div class="bg-gray-50 p-2 rounded">
+                    <p class="text-sm text-gray-500">Wind</p>
+                    <p id="wind-speed" class="font-medium"></p> 
+                </div>
+            </div>
+        </div>
+        <div id="error-message" class="text-red-500 text-center hidden"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
